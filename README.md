@@ -2,7 +2,7 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A2447,55:0077FF,100:00D4FF&height=175&section=header&text=RAFFI%20AHMAD%20ABHINAYA&fontSize=36&fontColor=FFFFFF&fontAlignY=40&desc=GAME%20DEV%20STUDENT%20%7C%20S.E.E.S.%20CODING%20MODE&descAlignY=62&descSize=15&descColor=E0F7FF&animation=fadeIn" width="100%" />
 
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=18&pause=1200&color=00D4FF&center=true&vCenter=true&width=600&height=32&lines=GAME+DEV+%40+SMK+TELKOM+MALANG;UNITY+2D%2F3D+%E2%80%A2+C%23+%E2%80%A2+PIXEL+ART;FRONT-END+WEB+%E2%80%A2+UI+DESIGN+%E2%80%A2+BEAT-MAKING" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=18&pause=1200&color=00D4FF&center=true&vCenter=true&width=600&height=32&lines=GAME+DEV+%40+SMK+TELKOM+MALANG;UNITY+2D%2F3D+%E2%80%A2+C%23+%E2%80%A2+PIXEL+ART;PROJECT MANAGER+%E2%80%A2+UI+DESIGN+%E2%80%A2+BEAT-MAKING" alt="Typing SVG" />
 
   <!-- QUICK ACTION BADGES -->
   <p align="center">
